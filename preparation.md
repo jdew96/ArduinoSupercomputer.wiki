@@ -15,6 +15,9 @@ _in order to effectively emulate the i2c net necessary for basic communication b
 a. start **another** arduino IDE by opening the slave.ino file in explorer (or _finder_ for you fruit people).<br>
 b. plug an additional arudino into a usb port.<br>
 c. make sure the port number of this additional IDE is changed to that of the device you just plugged in.<br>
+# wiring:<br>
+* AltSoftSerial uses D9 as an output and D8 as an input and connects between devices in a daisy-chain configuration. Connecting an input to the master is unnecessary.
+* i2c uses A4 and A5vfor CLK and CLR. Connect these in **parallel**.
 # 3. device communication:<br>
 * to read incoming data from the serial port on the arduino, the serial monitor must be opened. 
 * you can open one serial monitor per IDE (assuming that you opened each .ino file separately as described above.)
