@@ -1,4 +1,4 @@
-_warning: all questions will be answered with mildly condescending additional questions._
+_warning: all questions answered with mildly condescending additional questions._
 # have you pressed the reset button on the arduino?
 _still have the same problem?<br>
 read on.._
