@@ -18,8 +18,10 @@ b. plug an additional arudino into a usb port.<br>
 c. make sure the port number of this additional IDE is changed to that of the device you just plugged in.<br>
 # wiring:<br>
 * AltSoftSerial uses D9 as an output and D8 as an input and connects between devices in a daisy-chain configuration. Connecting an input to the master is unnecessary.
-* i2c uses A4 and A5vfor CLK and CLR. Connect these in **parallel**.
+* i2c uses A4 and A5v for CLK and CLR. Connect these in **parallel**.
 # 3. device communication:<br>
-* to read incoming data from the serial port on the arduino, the serial monitor must be opened. 
+* to read incoming data from the serial port on the arduino, the serial monitor must be opened.<br>
+![screenshot](https://user-images.githubusercontent.com/43857093/67816731-47923480-fa81-11e9-8cb5-9fa0ba8eb73d.png)
+* for god's sake, make sure the serial monitor baud is set to the appropriate value. (**115200** in this project)<br>
+![screenshot](https://user-images.githubusercontent.com/43857093/67816626-f71ad700-fa80-11e9-834a-cf7ef0f50edf.png)
 * you can open one serial monitor per IDE (assuming that you opened each .ino file separately as described above.)
-* for god's sake, make sure the serial monitor baud is set to the appropriate value. (**115200** in this project)
