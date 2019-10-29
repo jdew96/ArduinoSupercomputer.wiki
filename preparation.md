@@ -10,7 +10,11 @@ _in order to effectively emulate the i2c net necessary for basic communication b
 3. make sure the port number is changed to that of the device you just plugged in.
 4. start **another** arduino IDE by opening the slave.ino file in explorer (or _find_ for you fruit people).
 5. plug an additional arudino into a usb port.
-6. make sure the port number of this additional IDE is changed to that of the device you just plugged in.\
+6. make sure the port number of this additional IDE is changed to that of the device you just plugged in.
+7. if plugging in three devices:<br>
+a. start **another** arduino IDE by opening the slave.ino file in explorer (or _find_ for you fruit people).<br>
+b. plug an additional arudino into a usb port.<br>
+c. make sure the port number of this additional IDE is changed to that of the device you just plugged in.<br>
 # 3. device communication:<br>
 * to read incoming data from the serial port on the arduino, the serial monitor must be opened. 
 * you can open one serial monitor per IDE (assuming that you opened each .ino file separately as described above.)
