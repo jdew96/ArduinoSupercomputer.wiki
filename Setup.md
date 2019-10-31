@@ -1,7 +1,7 @@
 # 1. IDE:<br>
 _these steps should only be necessary once._
 * make sure the board is set to "Arduino Nano."
-* make sure the processor is set to "ATmega328P (Old Bootloader)"<br>
+* make sure the processor is set to "ATmega328P **(Old Bootloader)**"<br>
 ![screenshot](https://user-images.githubusercontent.com/43857093/67817547-2aab3080-fa84-11e9-975c-278e86a89a73.png)
 * the [AltSoftSerial](https://github.com/PaulStoffregen/AltSoftSerial) library needs to be installed via the library manager in the IDE.<br>
 ![screenshot](https://user-images.githubusercontent.com/43857093/67817644-8675b980-fa84-11e9-826a-7e7507be39aa.png)
