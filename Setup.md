@@ -3,7 +3,7 @@ _these steps should only be necessary once._
 * make sure the board is set to "Arduino Nano" under _tools_. 
 * make sure the processor is set to "ATmega328P **(Old Bootloader)**" under _tools_.<br>
 ![screenshot](https://user-images.githubusercontent.com/43857093/67817547-2aab3080-fa84-11e9-975c-278e86a89a73.png)
-* the [AltSoftSerial](https://github.com/PaulStoffregen/AltSoftSerial) library needs to be installed via the library manager under _sketch _ -> _include library_ -> _manage libraries_...<br>
+* the [AltSoftSerial](https://github.com/PaulStoffregen/AltSoftSerial) library needs to be installed via the library manager under _sketch_ -> _include library_ -> _manage libraries_...<br>
 ![screenshot](https://user-images.githubusercontent.com/43857093/67817644-8675b980-fa84-11e9-826a-7e7507be39aa.png)
 # 2. device:<br>
 _to effectively emulate the i2c net necessary for basic communication between devices, plugging in at least two arduinos is necessary. ideally, you would use all three, but this can complicate port assignment and requires three usb ports for effective debugging._
