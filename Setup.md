@@ -16,7 +16,7 @@ _to effectively emulate the i2c net necessary for basic communication between de
 ![screenshot](https://user-images.githubusercontent.com/43857093/67817445-cd16e400-fa83-11e9-96f8-d8451bdb2a4c.png)
 # 3. wiring:<br>
 * AltSoftSerial uses D9 as an output and D8 as an input and connects between devices in a daisy-chain configuration. Connecting an input to the master is unnecessary.
-* i2c uses A4 and A5v for CLK and CLR. Connect these in **parallel**.<br>
+* i2c uses A4 and A5 for CLK and CLR. Connect these in **parallel**.<br>
 ![screenshot](https://user-images.githubusercontent.com/43857093/67818345-2fbdaf00-fa87-11e9-835d-9be81f327703.png)
 # 4. communication:<br>
 * to read incoming data from the serial port on the arduino, the serial monitor must be opened.<br>
